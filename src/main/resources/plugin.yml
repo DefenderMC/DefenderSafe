@@ -1,0 +1,17 @@
+name: DefenderSafe
+version: '1.1.0'
+main: smp.defender.safe.DefenderSafe
+api-version: '1.21'
+description: Safes with a PIN, and a drill that breaks them open
+softdepend: [packetevents]
+commands:
+  recipes:
+    description: See the recipes of all the custom items
+    usage: /recipes
+  safe:
+    description: Give a safe or a drill, or remove the safe you look at
+    usage: "/safe [player] | drill [player] | remove"
+    permission: defender.safe
+permissions:
+  defender.safe:
+    default: op
